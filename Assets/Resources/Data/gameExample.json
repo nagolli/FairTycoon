@@ -1,0 +1,20 @@
+{
+  "mapConfig": {
+    "width": 2000,
+    "height": 2000
+  },
+  "generationConfig": {
+    "minTowns": 2,
+    "maxTowns": 5
+  },
+  "country": "ES",
+  "steep": 0.3,
+  "seed": 0,
+  "static": {
+  "townTypes": {
+    "small": { "min": 500, "max": 5000 },
+    "medium": { "min": 5001, "max": 20000 },
+    "large": { "min": 20001, "max": 100000 }
+  }
+ }
+}

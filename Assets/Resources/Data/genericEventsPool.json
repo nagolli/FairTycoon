@@ -1,0 +1,140 @@
+{
+  "randomEventPool": [
+    {
+      "id": "localFestival",
+      "label": {
+        "ES": "Fiestas locales",
+        "UK": "Local Festival",
+        "FR": "Fête votive",
+        "DE": "Volksfest"
+      },
+      "probability": 1.0,
+      "minDurationDays": 7,
+      "maxDurationDays": 14,
+      "minAttendanceImpact": {
+        "global": 0.05,
+        "children": 0.00,
+        "teens": 0.00,
+        "adults": 0.00,
+        "elders": 0.00,
+        "internationalTourism": 0.00,
+        "crime": 0.00
+      },
+      "maxAttendanceImpact": {
+        "global": 0.25,
+        "children": 0.25,
+        "teens": 0.25,
+        "adults": 0.25,
+        "elders": 0.25,
+        "internationalTourism": 0.25,
+        "crime": 0.05
+      },
+      "minTimesPerYear": 1,
+      "maxTimesPerYear": 1,
+      "minXYears": 1,
+      "maxXYears": 1
+    },
+    {
+      "id": "marketFair",
+      "label": {
+        "ES": "Feria de mercado",
+        "UK": "Market Fair",
+        "FR": "Foire du marché",
+        "DE": "Marktmesse"
+      },
+      "probability": 0.25,
+      "minDurationDays": 1,
+      "maxDurationDays": 3,
+      "minAttendanceImpact": {
+        "global": 0.05,
+        "children": 0.05,
+        "teens": 0.05,
+        "adults": 0.05,
+        "elders": 0.05,
+        "internationalTourism": 0.05,
+        "crime": 0.00
+      },
+      "maxAttendanceImpact": {
+        "global": 0.20,
+        "children": 0.20,
+        "teens": 0.20,
+        "adults": 0.20,
+        "elders": 0.20,
+        "internationalTourism": 0.20,
+        "crime": 0.00
+      },
+      "minTimesPerYear": 1,
+      "maxTimesPerYear": 4,
+      "minXYears": 1,
+      "maxXYears": 1
+    },
+    {
+      "id": "sportsTournament",
+      "label": {
+        "ES": "Torneo deportivo",
+        "UK": "Sports Tournament",
+        "FR": "Tournoi sportif",
+        "DE": "Sportturnier"
+      },
+      "probability": 0.20,
+      "minDurationDays": 2,
+      "maxDurationDays": 5,
+      "minAttendanceImpact": {
+        "global": 0.10,
+        "children": 0.10,
+        "teens": 0.10,
+        "adults": 0.10,
+        "elders": 0.10,
+        "internationalTourism": 0.10,
+        "crime": 0.00
+      },
+      "maxAttendanceImpact": {
+        "global": 0.30,
+        "children": 0.30,
+        "teens": 0.30,
+        "adults": 0.30,
+        "elders": 0.30,
+        "internationalTourism": 0.30,
+        "crime": 0.00
+      },
+      "minTimesPerYear": 1,
+      "maxTimesPerYear": 1,
+      "minXYears": 2,
+      "maxXYears": 6
+    },
+    {
+      "id": "culturalWeek",
+      "label": {
+        "ES": "Semana cultural",
+        "UK": "Cultural Week",
+        "FR": "Semaine culturelle",
+        "DE": "Kulturwoche"
+      },
+      "probability": 0.15,
+      "minDurationDays": 3,
+      "maxDurationDays": 10,
+      "minAttendanceImpact": {
+        "global": 0.15,
+        "children": 0.15,
+        "teens": 0.15,
+        "adults": 0.15,
+        "elders": 0.15,
+        "internationalTourism": 0.15,
+        "crime": 0.00
+      },
+      "maxAttendanceImpact": {
+        "global": 0.40,
+        "children": 0.40,
+        "teens": 0.40,
+        "adults": 0.40,
+        "elders": 0.40,
+        "internationalTourism": 0.40,
+        "crime": 0.00
+      },
+      "minTimesPerYear": 1,
+      "maxTimesPerYear": 2,
+      "minXYears": 1,
+      "maxXYears": 4
+    }
+  ]
+}

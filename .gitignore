@@ -1,0 +1,18 @@
+Assets/TextMesh Pro/
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+Builds/
+Recordings/
+MemoryCaptures/
+*.csproj
+*.unityproj
+*.sln
+*.userprefs
+.apk*
+.aab*
+*.exe
+*.app

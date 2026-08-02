@@ -1,0 +1,1767 @@
+﻿{
+  "attractions": [
+    {
+      "id": 101,
+      "category": "kids",
+      "labels": {
+        "ES": "Mini Coches Safari",
+        "UK": "Mini Safari Cars",
+        "FR": "Mini Voitures Safari",
+        "DE": "Mini-Safari-Autos"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Pequeños coches eléctricos que recorren un circuito con animales decorativos y luces suaves.",
+        "UK": "Small electric cars that travel along a circuit with decorative animals and soft lights.",
+        "FR": "Petits véhicules électriques qui parcourent un circuit avec des animaux décoratifs et des lumières douces.",
+        "DE": "Kleine elektrische Autos, die einen Kreislauf mit dekorativen Tieren und sanften Lichtern durchlaufen."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.95,
+          "risk": 0.002
+        },
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.97,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.30,
+        "teens": 0.05,
+        "adults": 0.05,
+        "elders": 0.00
+      },
+      "expectedPrice": 2.0,
+      "guestTrip": 20,
+      "tripHour": 8,
+      "cost": {
+        "buy": 6500,
+        "trip": 1,
+        "daily": 150
+      },
+      "tags": [
+        "childFriendly"
+      ]
+    },
+    {
+      "id": 102,
+      "category": "kids",
+      "labels": {
+        "ES": "Barquitos del Lago",
+        "UK": "Little Lake Boats",
+        "FR": "Petits Bateaux du Lac",
+        "DE": "Kleine Seeboote"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Pequeñas barcas circulares sobre una piscina artificial, ideales para los más pequeños.",
+        "UK": "Small circular boats on an artificial lake, ideal for the youngest.",
+        "FR": "Petits bateaux circulaires sur un lac artificiel, idéaux pour les plus petits.",
+        "DE": "Kleine kreisförmige Boote auf einem künstlichen See, ideal für die Kleinsten."
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.90,
+          "risk": 0.003
+        },
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.92,
+          "risk": 0.002
+        }
+      ],
+      "appeal": {
+        "children": 0.35,
+        "teens": 0.05,
+        "adults": 0.10,
+        "elders": 0.00
+      },
+      "expectedPrice": 2.0,
+      "guestTrip": 12,
+      "tripHour": 6,
+      "cost": {
+        "buy": 7200,
+        "trip": 1.5,
+        "daily": 180
+      },
+      "tags": [
+        "refreshing"
+      ]
+    },
+    {
+      "id": 103,
+      "category": "kids",
+      "labels": {
+        "ES": "Trenecito del Bosque Encantado",
+        "UK": "Enchanted Forest Train",
+        "FR": "Train de la Forêt Enchantée",
+        "DE": "Zauberwald-Zug"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Un tren infantil con túneles temáticos, música suave y efectos de sonido mágicos.",
+        "UK": "A small train with themed tunnels, soft music, and magical sound effects.",
+        "FR": "Un petit train avec des tunnels thématiques, de la musique douce et des effets sonores magiques.",
+        "DE": "Ein kleiner Zug mit thematischen Tunneln, sanfter Musik und magischen Klangeffekten."
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.88,
+          "risk": 0.003
+        },
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.94,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.40,
+        "teens": 0.10,
+        "adults": 0.10,
+        "elders": 0.05
+      },
+      "expectedPrice": 2.0,
+      "guestTrip": 10,
+      "tripHour": 20,
+      "cost": {
+        "buy": 9800,
+        "trip": 2,
+        "daily": 200
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 104,
+      "category": "kids",
+      "labels": {
+        "ES": "Saltadores Lunares",
+        "UK": "Lunar Jumpers",
+        "FR": "Sauteurs Lunaires",
+        "DE": "Mondhüpfer"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Mini camas elásticas con arneses para saltos seguros y divertidos.",
+        "UK": "Small elastic beds with harnesses for safe and fun jumps.",
+        "FR": "Petits lits élastiques avec harnais pour des sauts sûrs et amusants.",
+        "DE": "Kleine elastische Betten mit Gurtbefestigungen für sichere und unterhaltsame Sprünge."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.92,
+          "risk": 0.004
+        },
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.96,
+          "risk": 0.003
+        }
+      ],
+      "appeal": {
+        "children": 0.25,
+        "teens": 0.10,
+        "adults": 0.05,
+        "elders": 0.00
+      },
+      "expectedPrice": 2.0,
+      "guestTrip": 30,
+      "tripHour": 4,
+      "cost": {
+        "buy": 4800,
+        "trip": 0,
+        "daily": 120
+      },
+      "tags": [
+        "childFriendly"
+      ]
+    },
+    {
+      "id": 105,
+      "category": "kids",
+      "labels": {
+        "ES": "Tazas Giratorias Junior",
+        "UK": "Junior Spinning Cups",
+        "FR": "Tasses Tournantes Junior",
+        "DE": "Junior-Drehende Tassen"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Versión infantil de las tazas giratorias, más lenta y con música suave.",
+        "UK": "Junior version of the spinning cups, slower and with soft music.",
+        "FR": "Version junior des tasses tournantes, plus lente et avec de la musique douce.",
+        "DE": "Junior-Version der drehenden Tassen, langsamer und mit sanfter Musik."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.93,
+          "risk": 0.003
+        },
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.96,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.30,
+        "teens": 0.05,
+        "adults": 0.10,
+        "elders": 0.00
+      },
+      "expectedPrice": 2.0,
+      "guestTrip": 15,
+      "tripHour": 12,
+      "cost": {
+        "buy": 6900,
+        "trip": 1.2,
+        "daily": 150
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 201,
+      "category": "moderate",
+      "labels": {
+        "ES": "Barca Vikinga",
+        "UK": "Viking Ship",
+        "FR": "Bateau Viking",
+        "DE": "Wikingerschiff"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Clásico barco oscilante de intensidad media.",
+        "UK": "Classic moderate-intensity oscillating boat.",
+        "FR": "Bateau oscillant classique d'intensité modérée.",
+        "DE": "Klassisches moderates Schwebeschiff."
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.85,
+          "risk": 0.006
+        },
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.89,
+          "risk": 0.005
+        },
+        {
+          "count": 4,
+          "installationTime": 4,
+          "reliability": 0.93,
+          "risk": 0.004
+        }
+      ],
+      "appeal": {
+        "children": 0.05,
+        "teens": 0.20,
+        "adults": 0.20,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 10,
+      "tripHour": 40,
+      "cost": {
+        "buy": 15500,
+        "trip": 2.5,
+        "daily": 250
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 202,
+      "category": "moderate",
+      "labels": {
+        "ES": "Ciclón Orbital",
+        "UK": "Orbital Cyclone",
+        "FR": "Cyclone Orbital",
+        "DE": "Orbitaler Zyklon"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Plataforma giratoria con asientos que suben y bajan suavemente.",
+        "UK": "Rotating platform with seats that rise and fall smoothly.",
+        "FR": "Plateforme tournante avec sièges qui montent et descendent en douceur.",
+        "DE": "Drehende Plattform mit Sitzen, die sich sanft erhöhen und senken."
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.87,
+          "risk": 0.005
+        },
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.90,
+          "risk": 0.004
+        },
+        {
+          "count": 4,
+          "installationTime": 3,
+          "reliability": 0.93,
+          "risk": 0.003
+        }
+      ],
+      "appeal": {
+        "children": 0.05,
+        "teens": 0.25,
+        "adults": 0.20,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 12,
+      "tripHour": 24,
+      "cost": {
+        "buy": 14800,
+        "trip": 2,
+        "daily": 220
+      },
+      "tags": [
+        "refreshing"
+      ]
+    },
+    {
+      "id": 203,
+      "category": "moderate",
+      "labels": {
+        "ES": "Casa del Terror Ligera",
+        "UK": "Light Haunted House",
+        "FR": "Maison Hantée Légère",
+        "DE": "Leichtes Geisterhaus"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Pasaje del terror con sustos moderados y efectos de luz.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.80,
+          "risk": 0.007
+        },
+        {
+          "count": 4,
+          "installationTime": 3,
+          "reliability": 0.90,
+          "risk": 0.002
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.30,
+        "adults": 0.25,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 6,
+      "tripHour": 25,
+      "cost": {
+        "buy": 18200,
+        "trip": 3,
+        "daily": 300
+      },
+      "tags": [
+        "covered"
+      ]
+    },
+    {
+      "id": 204,
+      "category": "moderate",
+      "labels": {
+        "ES": "Tobogán Gigante",
+        "UK": "Giant Slide",
+        "FR": "Toboggan Géant",
+        "DE": "Riesige Rutsche"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Gran tobogán con alfombras para deslizarse.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.95,
+          "risk": 0.003
+        },
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.99,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.15,
+        "teens": 0.20,
+        "adults": 0.10,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 40,
+      "tripHour": 1,
+      "cost": {
+        "buy": 9000,
+        "trip": 0.8,
+        "daily": 150
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 205,
+      "category": "moderate",
+      "labels": {
+        "ES": "Sillas Voladoras",
+        "UK": "Flying Chairs",
+        "FR": "Chaises Volantes",
+        "DE": "Fliegende Stühle"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Carrusel aéreo con cadenas, intensidad media.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.88,
+          "risk": 0.005
+        },
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.91,
+          "risk": 0.004
+        },
+        {
+          "count": 4,
+          "installationTime": 3,
+          "reliability": 0.94,
+          "risk": 0.003
+        }
+      ],
+      "appeal": {
+        "children": 0.10,
+        "teens": 0.25,
+        "adults": 0.20,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 32,
+      "tripHour": 6,
+      "cost": {
+        "buy": 13500,
+        "trip": 1.8,
+        "daily": 200
+      },
+      "tags": [
+        "refreshing"
+      ]
+    },
+    {
+      "id": 301,
+      "category": "thrilling",
+      "labels": {
+        "ES": "Tormenta Vertical",
+        "UK": "Vertical Storm",
+        "FR": "Tempête Verticale",
+        "DE": "Vertikaler Sturm"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Torre de caída libre de 30 metros.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.75,
+          "risk": 0.010
+        },
+        {
+          "count": 4,
+          "installationTime": 3,
+          "reliability": 0.80,
+          "risk": 0.007
+        },
+        {
+          "count": 5,
+          "installationTime": 3,
+          "reliability": 0.85,
+          "risk": 0.004
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.40,
+        "adults": 0.35,
+        "elders": 0.00
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 8,
+      "tripHour": 16,
+      "cost": {
+        "buy": 32000,
+        "trip": 4,
+        "daily": 400
+      },
+      "tags": [
+        "thrill"
+      ]
+    },
+    {
+      "id": 302,
+      "category": "thrilling",
+      "labels": {
+        "ES": "El Giro del Dragón",
+        "UK": "Dragon Spin",
+        "FR": "Rotation du Dragon",
+        "DE": "Drachenwirbel"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Brazo mecánico que gira 360° con inversión completa.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.78,
+          "risk": 0.012
+        },
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.82,
+          "risk": 0.008
+        },
+        {
+          "count": 4,
+          "installationTime": 4,
+          "reliability": 0.88,
+          "risk": 0.004
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.45,
+        "adults": 0.40,
+        "elders": 0.00
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 10,
+      "tripHour": 20,
+      "cost": {
+        "buy": 34500,
+        "trip": 3.5,
+        "daily": 350
+      },
+      "tags": [
+        "thrill"
+      ]
+    },
+    {
+      "id": 303,
+      "category": "thrilling",
+      "labels": {
+        "ES": "Huracán 360",
+        "UK": "Hurricane 360",
+        "FR": "Ouragan 360",
+        "DE": "Hurrikan 360"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Plataforma circular que gira y se inclina violentamente.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.80,
+          "risk": 0.005
+        },
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.85,
+          "risk": 0.003
+        },
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.90,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.40,
+        "adults": 0.35,
+        "elders": 0.00
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 12,
+      "tripHour": 30,
+      "cost": {
+        "buy": 28000,
+        "trip": 3,
+        "daily": 320
+      },
+      "tags": [
+        "thrill"
+      ]
+    },
+    {
+      "id": 304,
+      "category": "thrilling",
+      "labels": {
+        "ES": "Martillo Titán",
+        "UK": "Titan Hammer",
+        "FR": "Marteau Titan",
+        "DE": "Titanhammer"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Gran martillo que sube y baja hasta quedar invertido.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.72,
+          "risk": 0.012
+        },
+        {
+          "count": 4,
+          "installationTime": 4,
+          "reliability": 0.81,
+          "risk": 0.009
+        },
+        {
+          "count": 5,
+          "installationTime": 5,
+          "reliability": 0.90,
+          "risk": 0.006
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.50,
+        "adults": 0.45,
+        "elders": 0.00
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 6,
+      "tripHour": 24,
+      "cost": {
+        "buy": 36000,
+        "trip": 4.5,
+        "daily": 450
+      },
+      "tags": [
+        "thrill"
+      ]
+    },
+    {
+      "id": 305,
+      "category": "thrilling",
+      "labels": {
+        "ES": "Ciclón Extremo",
+        "UK": "Extreme Cyclone",
+        "FR": "Cyclone Extrême",
+        "DE": "Extremer Zyklon"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Atracción pendular con giro completo y alta velocidad.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 0.77,
+          "risk": 0.011
+        },
+        {
+          "count": 3,
+          "installationTime": 3,
+          "reliability": 0.88,
+          "risk": 0.008
+        },
+        {
+          "count": 4,
+          "installationTime": 4,
+          "reliability": 0.93,
+          "risk": 0.005
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.45,
+        "adults": 0.40,
+        "elders": 0.00
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 10,
+      "tripHour": 32,
+      "cost": {
+        "buy": 30500,
+        "trip": 3.2,
+        "daily": 330
+      },
+      "tags": [
+        "thrill"
+      ]
+    },
+    {
+      "id": 601,
+      "category": "stall",
+      "labels": {
+        "ES": "Algodón de Azúcar",
+        "UK": "Cotton Candy",
+        "FR": "Barbe à Papa",
+        "DE": "Zuckerwatte"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Puesto clásico que vende algodón de azúcar recién hecho.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.97,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.30,
+        "teens": 0.20,
+        "adults": 0.15,
+        "elders": 0.10
+      },
+      "expectedPrice": 3.5,
+      "guestTrip": 1,
+      "tripHour": 40,
+      "cost": {
+        "buy": 2000,
+        "trip": 0.5,
+        "daily": 80
+      },
+      "tags": [
+        "classic",
+        "childFriendly"
+      ]
+    },
+    {
+      "id": 602,
+      "category": "stall",
+      "labels": {
+        "ES": "Tiro al Blanco",
+        "UK": "Shooting Gallery",
+        "FR": "Stand de Tir",
+        "DE": "Schießstand"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Juego de habilidad con premios pequeños.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.95,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.10,
+        "teens": 0.30,
+        "adults": 0.25,
+        "elders": 0.10
+      },
+      "expectedPrice": 3.5,
+      "guestTrip": 1,
+      "tripHour": 25,
+      "cost": {
+        "buy": 2500,
+        "trip": 0.2,
+        "daily": 100
+      },
+      "tags": [
+        "skill"
+      ]
+    },
+    {
+      "id": 603,
+      "category": "stall",
+      "labels": {
+        "ES": "Hamburguesas XXL",
+        "UK": "XXL Burgers",
+        "FR": "Burgers XXL",
+        "DE": "XXL-Burger"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Puesto de comida rápida con hamburguesas de gran tamaño.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.15,
+        "teens": 0.30,
+        "adults": 0.40,
+        "elders": 0.20
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 1,
+      "tripHour": 50,
+      "cost": {
+        "buy": 3000,
+        "trip": 1.0,
+        "daily": 120
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": 604,
+      "category": "stall",
+      "labels": {
+        "ES": "Patatas con salsa",
+        "UK": "Fries with Sauce",
+        "FR": "Frites avec Sauce",
+        "DE": "Pommes mit Soße"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Puesto especializado en patatas fritas con variedad de salsas.",
+        "UK": "Stand specialized in fried potatoes with a variety of sauces.",
+        "FR": "Stand spécialisé dans les pommes frites avec une variété de sauces.",
+        "DE": "Stand spezialisiert auf frittierte Kartoffeln mit einer Vielfalt an Soßen."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.10,
+        "teens": 0.25,
+        "adults": 0.35,
+        "elders": 0.20
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 1,
+      "tripHour": 45,
+      "cost": {
+        "buy": 2800,
+        "trip": 0.8,
+        "daily": 110
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": 605,
+      "category": "stall",
+      "labels": {
+        "ES": "Puesto de Peluches",
+        "UK": "Plush Toy Stand",
+        "FR": "Stand de Peluches",
+        "DE": "Plüschstand"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Venta de peluches y juguetes suaves, muy popular entre niños.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 1.00,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.40,
+        "teens": 0.20,
+        "adults": 0.15,
+        "elders": 0.10
+      },
+      "expectedPrice": 3.5,
+      "guestTrip": 1,
+      "tripHour": 30,
+      "cost": {
+        "buy": 2200,
+        "trip": 2.0,
+        "daily": 90
+      },
+      "tags": [
+        "souvenir",
+        "childFriendly"
+      ]
+    },
+    {
+      "id": 610,
+      "category": "stall",
+      "labels": {
+        "ES": "Churros y Chocolate",
+        "UK": "Chocolate & Churros",
+        "FR": "Chocolat & Churros",
+        "DE": "Schokolade & Churros"
+      },
+      "availableInCountries": [
+        "ES"
+      ],
+      "description": {
+        "ES": "Clásico español irresistible, perfecto para todas las edades en un día frio.",
+        "UK": "Irresistible Spanish classic, perfect for all ages on a cold day.",
+        "FR": "Classique espagnol irrésistible, parfait pour tous les âges lors d'un jour froid.",
+        "DE": "Unverzichtbare spanische Klassiker, perfekt für alle Altersgruppen an einem kalten Tag."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.25,
+        "teens": 0.30,
+        "adults": 0.45,
+        "elders": 0.40
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 1,
+      "tripHour": 60,
+      "cost": {
+        "buy": 3500,
+        "trip": 0.2,
+        "daily": 150
+      },
+      "tags": [
+        "classic",
+        "food",
+        "heating"
+      ]
+    },
+    {
+      "id": 611,
+      "category": "stall",
+      "labels": {
+        "ES": "Crepes Artesanales",
+        "UK": "Artisanal Crepes",
+        "FR": "Crêpes Artisanales",
+        "DE": "Handgemachte Crêpes"
+      },
+      "availableInCountries": [
+        "FR"
+      ],
+      "description": {
+        "ES": "Crêpes dulces y salados preparados al momento.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.20,
+        "teens": 0.30,
+        "adults": 0.45,
+        "elders": 0.35
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 1,
+      "tripHour": 50,
+      "cost": {
+        "buy": 3200,
+        "trip": 0.5,
+        "daily": 130
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": 612,
+      "category": "stall",
+      "labels": {
+        "ES": "Puesto de Bratwurst",
+        "UK": "Bratwurst Grill",
+        "FR": "Grillade de Bratwurst",
+        "DE": "Bratwurst-Grill"
+      },
+      "availableInCountries": [
+        "DE"
+      ],
+      "description": {
+        "ES": "Puesto de salchichas alemanas a la parrilla.",
+        "UK": "German sausage stand on the grill.",
+        "FR": "Stand de saucisses allemandes sur la grille.",
+        "DE": "Stand für deutsche Würstchen auf dem Grill."
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.10,
+        "teens": 0.25,
+        "adults": 0.50,
+        "elders": 0.40
+      },
+      "expectedPrice": 4.5,
+      "guestTrip": 1,
+      "tripHour": 40,
+      "cost": {
+        "buy": 3300,
+        "trip": 1,
+        "daily": 120
+      },
+      "tags": [
+        "food",
+        "heating"
+      ]
+    },
+    {
+      "id": 613,
+      "category": "stall",
+      "labels": {
+        "ES": "Fish & Chips Express",
+        "UK": "Fish & Chips Express",
+        "FR": "Fish & Chips Express",
+        "DE": "Fish & Chips Express"
+      },
+      "availableInCountries": [
+        "UK"
+      ],
+      "description": {
+        "ES": "Clásico británico servido de forma rápida y caliente.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.15,
+        "teens": 0.30,
+        "adults": 0.45,
+        "elders": 0.35
+      },
+      "expectedPrice": 4.5,
+      "guestTrip": 1,
+      "tripHour": 40,
+      "cost": {
+        "buy": 3400,
+        "trip": 1.5,
+        "daily": 120
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": 701,
+      "category": "spectacles",
+      "labels": {
+        "ES": "Verbena Popular",
+        "UK": "Folk Festival",
+        "FR": "Fête Populaire",
+        "DE": "Volksfest"
+      },
+      "availableInCountries": [
+        "ES"
+      ],
+      "description": {
+        "ES": "Fiesta popular con música, baile y ambiente festivo tradicional.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.95,
+          "risk": 0.001
+        },
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 1.00,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.20,
+        "teens": 0.25,
+        "adults": 0.50,
+        "elders": 0.40
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 200,
+      "tripHour": 0.5,
+      "cost": {
+        "buy": 12000,
+        "trip": 300,
+        "daily": 200
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 702,
+      "category": "spectacles",
+      "labels": {
+        "ES": "Espectáculo de Mimos",
+        "UK": "Mime Show",
+        "FR": "Spectacle de Mimes",
+        "DE": "Pantomimen-Show"
+      },
+      "availableInCountries": [
+        "FR"
+      ],
+      "description": {
+        "ES": "Actuación artística de mimos con humor y expresión corporal.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 1.00,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.30,
+        "teens": 0.20,
+        "adults": 0.45,
+        "elders": 0.40
+      },
+      "expectedPrice": 4.0,
+      "guestTrip": 80,
+      "tripHour": 1,
+      "cost": {
+        "buy": 8000,
+        "trip": 150,
+        "daily": 150
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 703,
+      "category": "spectacles",
+      "labels": {
+        "ES": "Banda en Vivo BierFest",
+        "UK": "BierFest Live-Band",
+        "FR": "Bande en Direct BierFest",
+        "DE": "BierFest Live-Band"
+      },
+      "availableInCountries": [
+        "DE"
+      ],
+      "description": {
+        "ES": "Música festiva estilo Oktoberfest con ambiente alegre.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.95,
+          "risk": 0.001
+        },
+        {
+          "count": 2,
+          "installationTime": 2,
+          "reliability": 1.00,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.10,
+        "teens": 0.20,
+        "adults": 0.55,
+        "elders": 0.40
+      },
+      "expectedPrice": 4.5,
+      "guestTrip": 200,
+      "tripHour": 0.5,
+      "cost": {
+        "buy": 15000,
+        "trip": 400,
+        "daily": 250
+      },
+      "tags": [
+        "classic"
+      ]
+    },
+    {
+      "id": 704,
+      "category": "spectacles",
+      "labels": {
+        "ES": "Magia Callejera Real",
+        "UK": "Royal Street Magic",
+        "FR": "Magie de Rue Royale",
+        "DE": "Königliche Straßenmagie"
+      },
+      "availableInCountries": [
+        "UK"
+      ],
+      "description": {
+        "ES": "Show de magia callejera con estética británica.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 1,
+          "reliability": 0.93,
+          "risk": 0.001
+        }
+      ],
+      "appeal": {
+        "children": 0.30,
+        "teens": 0.30,
+        "adults": 0.45,
+        "elders": 0.35
+      },
+      "expectedPrice": 4.5,
+      "guestTrip": 60,
+      "tripHour": 1,
+      "cost": {
+        "buy": 6500,
+        "trip": 100,
+        "daily": 120
+      },
+      "tags": [
+        "classic",
+        "childFriendly"
+      ]
+    },
+    {
+      "id": 501,
+      "category": "services",
+      "labels": {
+        "ES": "Baños Portátiles Premium",
+        "UK": "Premium Portable Toilets",
+        "FR": "Toilettes Portables Premium",
+        "DE": "Premium-Mobiltoiletten"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Baños de alta calidad que mejoran la higiene y la satisfacción general del público.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 0.98,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.05,
+        "adults": 0.10,
+        "elders": 0.10
+      },
+      "expectedPrice": 0.0,
+      "guestTrip": 0,
+      "tripHour": 0,
+      "cost": {
+        "buy": 1500,
+        "trip": 0,
+        "daily": 0
+      },
+      "tags": [
+        "comfort"
+      ]
+    },
+    {
+      "id": 502,
+      "category": "services",
+      "labels": {
+        "ES": "Puesto de Seguridad y Primeros Auxilios",
+        "UK": "Security & First Aid Station",
+        "FR": "Poste de Sécurité et Premiers Secours",
+        "DE": "Sicherheits- und Erste-Hilfe-Station"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Reduce crimen y riesgo de accidentes, aumentando la seguridad general de la feria.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 1.00,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.05,
+        "adults": 0.10,
+        "elders": 0.10
+      },
+      "expectedPrice": 0.0,
+      "guestTrip": 0,
+      "tripHour": 0,
+      "cost": {
+        "buy": 2000,
+        "trip": 0,
+        "daily": 0
+      },
+      "tags": [
+        "safety"
+      ]
+    },
+    {
+      "id": 503,
+      "category": "services",
+      "labels": {
+        "ES": "Taquillas y Consigna",
+        "UK": "Lockers & Storage",
+        "FR": "Consignes et Casiers",
+        "DE": "Schließfächer & Gepäckaufbewahrung"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Aumenta la comodidad y mejora la experiencia general de los visitantes.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 1,
+          "installationTime": 0,
+          "reliability": 1.00,
+          "risk": 0.000
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.05,
+        "adults": 0.10,
+        "elders": 0.10
+      },
+      "expectedPrice": 0.0,
+      "guestTrip": 0,
+      "tripHour": 0,
+      "cost": {
+        "buy": 2500,
+        "trip": 0,
+        "daily": 0
+      },
+      "tags": [
+        "comfort"
+      ]
+    },
+    {
+      "id": 401,
+      "category": "rollerCoaster",
+      "labels": {
+        "ES": "Thunder Serpent",
+        "UK": "Thunder Serpent",
+        "FR": "Serpent Tonnerre",
+        "DE": "Donnerschlange"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Montaña rusa metálica compacta con curvas cerradas y aceleración brusca.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 4,
+          "installationTime": 2,
+          "reliability": 0.70,
+          "risk": 0.015
+        },
+        {
+          "count": 5,
+          "installationTime": 3,
+          "reliability": 0.80,
+          "risk": 0.010
+        },
+        {
+          "count": 6,
+          "installationTime": 4,
+          "reliability": 0.90,
+          "risk": 0.005
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.55,
+        "adults": 0.50,
+        "elders": 0.00
+      },
+      "expectedPrice": 5.0,
+      "guestTrip": 14,
+      "tripHour": 24,
+      "cost": {
+        "buy": 90000,
+        "trip": 6,
+        "daily": 600
+      },
+      "tags": [
+        "thrill",
+        "famous"
+      ]
+    },
+    {
+      "id": 402,
+      "category": "rollerCoaster",
+      "labels": {
+        "ES": "Solaris Hyperloop",
+        "UK": "Solaris Hyperloop",
+        "FR": "Hyperloop Solaris",
+        "DE": "Solaris-Hyperloop"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Montaña rusa de gran tamaño con doble lanzamiento e inversión múltiple.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 6,
+          "installationTime": 4,
+          "reliability": 0.65,
+          "risk": 0.018
+        },
+        {
+          "count": 7,
+          "installationTime": 5,
+          "reliability": 0.75,
+          "risk": 0.012
+        },
+        {
+          "count": 8,
+          "installationTime": 6,
+          "reliability": 0.85,
+          "risk": 0.009
+        }
+      ],
+      "appeal": {
+        "children": 0.00,
+        "teens": 0.65,
+        "adults": 0.60,
+        "elders": 0.00
+      },
+      "expectedPrice": 5.0,
+      "guestTrip": 10,
+      "tripHour": 32,
+      "cost": {
+        "buy": 120000,
+        "trip": 8,
+        "daily": 900
+      },
+      "tags": [
+        "thrill",
+        "premium"
+      ]
+    },
+    {
+      "id": 403,
+      "category": "rollerCoaster",
+      "labels": {
+        "ES": "Montaña Mágica Infantil",
+        "UK": "Magic Kids Coaster",
+        "FR": "Montagne Magique Enfants",
+        "DE": "Magische Kinderachterbahn"
+      },
+      "availableInCountries": [
+        "ES",
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "description": {
+        "ES": "Montaña rusa infantil con curvas suaves, túneles coloridos y velocidad moderada.",
+        "UK": "",
+        "FR": "",
+        "DE": ""
+      },
+      "trailers": [
+        {
+          "count": 2,
+          "installationTime": 1,
+          "reliability": 0.80,
+          "risk": 0.010
+        },
+        {
+          "count": 3,
+          "installationTime": 2,
+          "reliability": 0.85,
+          "risk": 0.005
+        }
+      ],
+      "appeal": {
+        "children": 0.45,
+        "teens": 0.15,
+        "adults": 0.10,
+        "elders": 0.00
+      },
+      "expectedPrice": 3.0,
+      "guestTrip": 12,
+      "tripHour": 18,
+      "cost": {
+        "buy": 45000,
+        "trip": 3,
+        "daily": 300
+      },
+      "tags": [
+        "childFriendly",
+        "classic"
+      ]
+    }
+  ]
+}

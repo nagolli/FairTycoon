@@ -1,0 +1,360 @@
+{
+  "countries": [
+    {
+      "id": "ES",
+      "nationalEvents": [
+        {
+          "id": "Summer Holidays",
+          "label": {
+            "ES": "Vacaciones de verano",
+            "UK": "Summer Holidays",
+            "FR": "Vacances d'été",
+            "DE": "Sommerferien"
+          },
+          "startDate": "20-06",
+          "durationDays": 75,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.30,
+            "children": 0.40,
+            "teens": 0.35,
+            "adults": 0.20,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Christmas",
+          "label": {
+            "ES": "Navidades",
+            "UK": "Christmas",
+            "FR": "Noël",
+            "DE": "Weihnachten"
+          },
+          "startDate": "22-12",
+          "durationDays": 14,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.25,
+            "children": 0.30,
+            "teens": 0.20,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Easter",
+          "label": {
+            "ES": "Semana Santa",
+            "UK": "Easter",
+            "FR": "Pâques",
+            "DE": "Ostern"
+          },
+          "startDate": "01-04",
+          "durationDays": 7,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.20,
+            "children": 0.10,
+            "teens": 0.15,
+            "adults": 0.25,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "General Elections",
+          "label": {
+            "ES": "Elecciones Generales",
+            "UK": "General Elections",
+            "FR": "Élections générales",
+            "DE": "Allgemeine Wahlen"
+          },
+          "startDate": "15-05",
+          "durationDays": 1,
+          "everyXYears": 4,
+          "attendanceImpact": {
+            "global": -0.10,
+            "children": -0.05,
+            "teens": -0.10,
+            "adults": -0.15,
+            "elders": -0.10,
+            "internationalTourism": 0.00,
+            "crime": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "UK",
+      "nationalEvents": [
+        {
+          "id": "Summer Holidays",
+          "label": {
+            "ES": "Vacaciones de verano",
+            "UK": "Summer Holidays",
+            "FR": "Vacances d'été",
+            "DE": "Sommerferien"
+          },
+          "startDate": "15-07",
+          "durationDays": 60,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.25,
+            "children": 0.35,
+            "teens": 0.30,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Christmas",
+          "label": {
+            "ES": "Navidades",
+            "UK": "Christmas",
+            "FR": "Noël",
+            "DE": "Weihnachten"
+          },
+          "startDate": "24-12",
+          "durationDays": 10,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.20,
+            "children": 0.25,
+            "teens": 0.20,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Easter",
+          "label": {
+            "ES": "Semana Santa",
+            "UK": "Easter",
+            "FR": "Pâques",
+            "DE": "Ostern"
+          },
+          "startDate": "01-04",
+          "durationDays": 4,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.15,
+            "children": 0.10,
+            "teens": 0.15,
+            "adults": 0.20,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "General Elections",
+          "label": {
+            "ES": "Elecciones Generales",
+            "UK": "General Elections",
+            "FR": "Élections générales",
+            "DE": "Allgemeine Wahlen"
+          },
+          "startDate": "10-05",
+          "durationDays": 1,
+          "everyXYears": 5,
+          "attendanceImpact": {
+            "global": -0.10,
+            "children": -0.05,
+            "teens": -0.10,
+            "adults": -0.15,
+            "elders": -0.10,
+            "internationalTourism": 0.00,
+            "crime": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "FR",
+      "nationalEvents": [
+        {
+          "id": "Summer Holidays",
+          "label": {
+            "ES": "Vacaciones de verano",
+            "UK": "Summer Holidays",
+            "FR": "Vacances d'été",
+            "DE": "Sommerferien"
+          },
+          "startDate": "05-07",
+          "durationDays": 65,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.28,
+            "children": 0.35,
+            "teens": 0.30,
+            "adults": 0.18,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Christmas",
+          "label": {
+            "ES": "Navidades",
+            "UK": "Christmas",
+            "FR": "Noël",
+            "DE": "Weihnachten"
+          },
+          "startDate": "24-12",
+          "durationDays": 12,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.22,
+            "children": 0.30,
+            "teens": 0.20,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Easter",
+          "label": {
+            "ES": "Semana Santa",
+            "UK": "Easter",
+            "FR": "Pâques",
+            "DE": "Ostern"
+          },
+          "startDate": "01-04",
+          "durationDays": 3,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.15,
+            "children": 0.10,
+            "teens": 0.15,
+            "adults": 0.20,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "General Elections",
+          "label": {
+            "ES": "Elecciones Nacionales",
+            "UK": "National Elections",
+            "FR": "Élections nationales",
+            "DE": "Nationale Wahlen"
+          },
+          "startDate": "12-04",
+          "durationDays": 1,
+          "everyXYears": 5,
+          "attendanceImpact": {
+            "global": -0.10,
+            "children": -0.05,
+            "teens": -0.10,
+            "adults": -0.15,
+            "elders": -0.10,
+            "internationalTourism": 0.00,
+            "crime": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "DE",
+      "nationalEvents": [
+        {
+          "id": "Summer Holidays",
+          "label": {
+            "ES": "Vacaciones de verano",
+            "UK": "Summer Holidays",
+            "FR": "Vacances d'été",
+            "DE": "Sommerferien"
+          },
+          "startDate": "01-07",
+          "durationDays": 45,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.20,
+            "children": 0.30,
+            "teens": 0.25,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Christmas",
+          "label": {
+            "ES": "Navidades",
+            "UK": "Christmas",
+            "FR": "Noël",
+            "DE": "Weihnachten"
+          },
+          "startDate": "24-12",
+          "durationDays": 12,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.22,
+            "children": 0.25,
+            "teens": 0.20,
+            "adults": 0.15,
+            "elders": 0.10,
+            "internationalTourism": 0.10,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "Easter",
+          "label": {
+            "ES": "Semana Santa",
+            "UK": "Easter",
+            "FR": "Pâques",
+            "DE": "Ostern"
+          },
+          "startDate": "01-04",
+          "durationDays": 4,
+          "everyXYears": 1,
+          "attendanceImpact": {
+            "global": 0.15,
+            "children": 0.10,
+            "teens": 0.15,
+            "adults": 0.20,
+            "elders": 0.10,
+            "internationalTourism": 0.05,
+            "crime": 0.00
+          }
+        },
+        {
+          "id": "General Elections",
+          "label": {
+            "ES": "Elecciones Generales",
+            "UK": "General Elections",
+            "FR": "Élections générales",
+            "DE": "Allgemeine Wahlen"
+          },
+          "startDate": "20-09",
+          "durationDays": 1,
+          "everyXYears": 4,
+          "attendanceImpact": {
+            "global": -0.10,
+            "children": -0.05,
+            "teens": -0.10,
+            "adults": -0.15,
+            "elders": -0.10,
+            "internationalTourism": 0.00,
+            "crime": 0.05
+          }
+        }
+      ]
+    }
+  ]
+}

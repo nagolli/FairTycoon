@@ -1,0 +1,163 @@
+{
+  "tags": [
+    {
+      "id": "famous",
+      "labels": {
+        "ES": "Famosa",
+        "UK": "Famous",
+        "FR": "Célèbre",
+        "DE": "Berühmt"
+      },
+      "effects": {
+        "localTourismBonus": 0.20
+      }
+    },
+    {
+      "id": "refreshing",
+      "labels": {
+        "ES": "Refrescante",
+        "UK": "Refreshing",
+        "FR": "Rafraîchissante",
+        "DE": "Erfrischend"
+      },
+      "effects": {
+        "hotBonus": 0.15,
+        "extremelyHotBonus": 0.30
+      }
+    },
+    {
+      "id": "heating",
+      "labels": {
+        "ES": "Calida",
+        "UK": "Warm",
+        "FR": "Chaud",
+        "DE": "Warm"
+      },
+      "effects": {
+        "coldBonus": 0.15,
+        "extremelyColdBonus": 0.30
+      }
+    },
+    {
+      "id": "covered",
+      "labels": {
+        "ES": "Tapada",
+        "UK": "Covered",
+        "FR": "Couverte",
+        "DE": "Überdacht"
+      },
+      "effects": {
+        "rainPenaltyNegated": true,
+        "heavyRainPenaltyNegated": true
+      }
+    },
+    {
+      "id": "classic",
+      "labels": {
+        "ES": "Clásica",
+        "UK": "Classic",
+        "FR": "Classique",
+        "DE": "Klassisch"
+      },
+      "effects": {
+        "fatigueReductionAdults": 0.50,
+        "fatigueReductionElders": 0.25
+      }
+    },
+    {
+      "id": "premium",
+      "labels": {
+        "ES": "Premium",
+        "UK": "Premium",
+        "FR": "Premium",
+        "DE": "Premium"
+      },
+      "effects": {
+        "priceTolerance": 0.20
+      }
+    },
+    {
+      "id": "childFriendly",
+      "labels": {
+        "ES": "Amigable para niños",
+        "UK": "Child Friendly",
+        "FR": "Adaptée aux enfants",
+        "DE": "Kinderfreundlich"
+      },
+      "effects": {
+        "fatigueReductionChildren": 0.50
+      }
+    },
+    {
+      "id": "skill",
+      "labels": {
+        "ES": "Habilidad",
+        "UK": "Skill",
+        "FR": "Adresse",
+        "DE": "Geschicklichkeit"
+      },
+      "effects": {
+        "fatigueDoubleChance": 0.10,
+        "fatigueNoConsumeChance": 0.20,
+        "fatigueResetChance": 0.05
+      }
+    },
+    {
+      "id": "food",
+      "labels": {
+        "ES": "Comida",
+        "UK": "Food",
+        "FR": "Nourriture",
+        "DE": "Essen"
+      },
+      "effects": {}
+    },
+    {
+      "id": "souvenir",
+      "labels": {
+        "ES": "Souvenir",
+        "UK": "Souvenir",
+        "FR": "Souvenir",
+        "DE": "Souvenir"
+      },
+      "effects": {}
+    },
+    {
+      "id": "comfort",
+      "labels": {
+        "ES": "Comodidad",
+        "UK": "Comfort",
+        "FR": "Confort",
+        "DE": "Komfort"
+      },
+      "effects": {
+        "globalAppealBonus": 0.05
+      }
+    },
+    {
+      "id": "safety",
+      "labels": {
+        "ES": "Seguridad",
+        "UK": "Safety",
+        "FR": "Sécurité",
+        "DE": "Sicherheit"
+      },
+      "effects": {
+        "crimeReduction": 0.20,
+        "accidentPenaltyReduction": 0.30
+      }
+    },
+    {
+      "id": "thrill",
+      "labels": {
+        "ES": "Intensa",
+        "UK": "Thrill",
+        "FR": "À Sensations",
+        "DE": "Thrill"
+      },
+      "effects": {
+        "fatigueReductionTeens": 0.50
+      }
+    }
+  ]
+}
