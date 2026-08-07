@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 
 public class AttractionDataPool
@@ -55,4 +56,28 @@ public class CostData
     public double trip { get; set; }
     public double daily { get; set; }
     public double buy { get; set; }
+}
+
+public enum CategoriesKeys
+{
+    kids,
+    moderate,
+    thrilling,
+    rollerCoaster,
+    stall,
+    services,
+    spectacles
+}
+
+public enum DemographicKeys
+{
+    children,
+    teens,
+    adults,
+    elders,
+    mean,
+    max,
+    min,
+    sum
+
 }

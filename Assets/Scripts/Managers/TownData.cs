@@ -1,9 +1,6 @@
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Linq;
-using Newtonsoft.Json;
-using UnityEngine;
 
 [Serializable]
 public class Town
@@ -33,6 +30,9 @@ public class Town
     public Policies policies;
 
     public List<FairSlot> fairSlots;
+    internal double accumFatigue; //De 0 a 1
+    internal int reputation = 8; //De 0 a 10
+    internal int index;
 
     public Town()
     {
@@ -40,12 +40,13 @@ public class Town
         neighbors = new Dictionary<string, Town>();
         fairSlots = new List<FairSlot>();
     }
-    public Town(Country parent)
+    public Town(Country parent, int ind)
     {
         country = parent;
         townEvents = new Dictionary<string, Event>();
         neighbors = new Dictionary<string, Town>();
         fairSlots = new List<FairSlot>();
+        index = ind;
     }
 
     public void addNeighbor(Town town)
@@ -213,7 +214,7 @@ public class Town
         policies = new Policies(population);
     }
 
-    internal void addTownEvent(Event townEvent)
+    public void addTownEvent(Event townEvent)
     {
         if (!townEvents.ContainsKey(townEvent.id))
         {
@@ -221,7 +222,7 @@ public class Town
         }
     }
 
-    internal string getShortPopulation()
+    public string getShortPopulation()
     {
         if (population > 1000000)
         {
@@ -233,6 +234,73 @@ public class Town
         }
         return population.ToString();
     }
+
+    public double getCrimeLevel(List<AttractionItem> attractions)
+    {
+        return tourismRates.crime
+        - attractions.Where((AttractionItem ride) => ride.hasEffect(RideEffects.crimeReduction))
+        .Sum((AttractionItem ride) => ride.getEffectValue(RideEffects.crimeReduction));
+    }
+
+    public int getPopulation(DemographicKeys demographic)
+    {
+        int result = demographic switch
+        {
+            DemographicKeys.children => demographics.children,
+            DemographicKeys.teens => demographics.teens,
+            DemographicKeys.adults => demographics.adults,
+            DemographicKeys.elders => demographics.elders,
+            DemographicKeys.min => Math.Min(Math.Min(demographics.children, demographics.teens), Math.Min(demographics.adults, demographics.elders)),
+            DemographicKeys.max => Math.Max(Math.Max(demographics.children, demographics.teens), Math.Max(demographics.adults, demographics.elders)),
+            DemographicKeys.mean => (demographics.children + demographics.teens + demographics.adults + demographics.elders) / 4,
+            DemographicKeys.sum => demographics.children + demographics.teens + demographics.adults + demographics.elders,
+            _ => 0
+        };
+        return result;
+    }
+
+    public double getTourismLevel(List<AttractionItem> attractions)
+    {
+        return tourismRates.international
+        + attractions.Where((AttractionItem ride) => ride.hasEffect(RideEffects.internationalTourismBonus))
+        .Sum((AttractionItem ride) => ride.getEffectValue(RideEffects.internationalTourismBonus));
+    }
+
+    void applyReputation(ReputationEffects effect)
+    {
+        if (effect == ReputationEffects.accident)
+            reputation = 0;
+        if (effect == ReputationEffects.broken)
+            reputation -= 2;
+        if (effect == ReputationEffects.nostalgy)
+            reputation += 1;
+    }
+
+    public void newYear()
+    {
+        applyReputation(ReputationEffects.nostalgy);
+    }
+
+    public void newMonth()
+    {
+
+    }
+
+    public void newDay(bool affectedByFair)
+    {
+        if (!affectedByFair)
+        {
+            double ratio = 0.01; //0.01 realista, 0.03 equilibrada, 0.05 arcade
+            accumFatigue *= 1 - ratio;
+        }
+    }
+}
+
+public enum ReputationEffects
+{
+    nostalgy,
+    broken,
+    accident
 }
 
 public enum FeeType

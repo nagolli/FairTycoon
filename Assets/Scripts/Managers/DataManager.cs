@@ -219,5 +219,10 @@ public static class DataManager
         return attractionTypes.GetValueOrDefault(typeId);
     }
 
+    public static CategoryData getAttractionType(AttractionData data)
+    {
+        return attractionTypes.GetValueOrDefault(data.category);
+    }
+
     #endregion
 }

@@ -21,8 +21,8 @@
         "DE": "Erfrischend"
       },
       "effects": {
-        "hotBonus": 0.15,
-        "extremelyHotBonus": 0.30
+        "hotBonus": 0.02,
+        "extremelyHotBonus": 0.04
       }
     },
     {
@@ -34,8 +34,8 @@
         "DE": "Warm"
       },
       "effects": {
-        "coldBonus": 0.15,
-        "extremelyColdBonus": 0.30
+        "coldBonus": 0.02,
+        "extremelyColdBonus": 0.04
       }
     },
     {
@@ -47,8 +47,8 @@
         "DE": "Überdacht"
       },
       "effects": {
-        "rainPenaltyNegated": true,
-        "heavyRainPenaltyNegated": true
+        "rainPenaltyBonus": 0.02,
+        "heavyRainPenaltyBonus": 0.04
       }
     },
     {

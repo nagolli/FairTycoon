@@ -11,5 +11,5 @@ public class TagData
 
     public Dictionary<string, string> labels { get; set; }
 
-    public Dictionary<string, object> effects { get; set; }
+    public Dictionary<string, double> effects { get; set; }
 }

@@ -13,7 +13,7 @@ TagManager:
   - UI
   - Background
   - Cities
-  - 
+  - UI Top
   - 
   - 
   - 
@@ -46,6 +46,9 @@ TagManager:
     locked: 0
   - name: Cities
     uniqueID: 1197005331
+    locked: 0
+  - name: UI Top
+    uniqueID: 2720575293
     locked: 0
   m_RenderingLayers:
   - Default

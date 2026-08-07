@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
@@ -13,8 +14,9 @@ public class AttractionsBuyController : MonoBehaviour
     [SerializeField] private Button buttonHide;
     private GameLogic gameLogic;
     private MapGUIController parentController;
+    private System.Action onBuyAttraction;
 
-    public static AttractionsBuyController Create(AttractionsBuyController prefab, MapGUIController parentController, Transform parent, bool visible = true)
+    public static AttractionsBuyController Create(AttractionsBuyController prefab, MapGUIController parentController, Transform parent, Action onBuyAttraction, bool visible = true)
     {
         if (Instance != null)
             return Instance;
@@ -23,6 +25,7 @@ public class AttractionsBuyController : MonoBehaviour
         if (!visible)
             controller.gameObject.SetActive(false);
         controller.parentController = parentController;
+        controller.onBuyAttraction = onBuyAttraction;
 
         return controller.GetComponent<AttractionsBuyController>();
     }
@@ -33,7 +36,7 @@ public class AttractionsBuyController : MonoBehaviour
         Initialize();
     }
 
-    public void Toggle(GameLogic game)
+    public void Toggle(ref GameLogic game)
     {
         if (panel.activeSelf)
         {
@@ -42,7 +45,7 @@ public class AttractionsBuyController : MonoBehaviour
         else
         {
             gameLogic = game;
-            Show(game);
+            Show(ref game);
         }
     }
 
@@ -121,6 +124,10 @@ public class AttractionsBuyController : MonoBehaviour
     {
         selectedCategory = category;
         UpdateCategoryDescription();
+        if (selectedRide[selectedCategory] == null && rides[selectedCategory].Count > 0)
+        {
+            SelectRide(rides[selectedCategory][0]);
+        }
         SelectRide(null);
         FillRideList();
     }
@@ -142,6 +149,10 @@ public class AttractionsBuyController : MonoBehaviour
         if (ride == null)
         {
             rideDescription.SetText("");
+            trailer1Button.gameObject.SetActive(false);
+            trailer2Button.gameObject.SetActive(false);
+            trailer3Button.gameObject.SetActive(false);
+            trailer4Button.gameObject.SetActive(false);
         }
         else
         {
@@ -150,6 +161,59 @@ public class AttractionsBuyController : MonoBehaviour
                 ride.cost.buy + "€\n" +
                 String.Join(",", ride.tags) + "\n" +
                 ride.description[CountryId.ES.ToString()]);
+
+            if (gameLogic.money < ride.cost.buy)
+            {
+                trailer1Button.interactable = false;
+                trailer2Button.interactable = false;
+                trailer3Button.interactable = false;
+                trailer4Button.interactable = false;
+            }
+            else
+            {
+                trailer1Button.interactable = true;
+                trailer2Button.interactable = true;
+                trailer3Button.interactable = true;
+                trailer4Button.interactable = true;
+            }
+
+            if (ride.trailers.Count > 0)
+            {
+                //Enabled no funciona
+                trailer1Button.gameObject.SetActive(true);
+                trailer1Button.transform.GetChild(0).GetComponent<TMPro.TMP_Text>().text = ride.trailers[0].count == 1 ? "1 trailer" : ride.trailers[0].count + " trailers";
+            }
+            else
+            {
+                trailer1Button.gameObject.SetActive(false);
+            }
+            if (ride.trailers.Count > 1)
+            {
+                trailer2Button.gameObject.SetActive(true);
+                trailer2Button.transform.GetChild(0).GetComponent<TMPro.TMP_Text>().text = ride.trailers[1].count + " trailers";
+            }
+            else
+            {
+                trailer2Button.gameObject.SetActive(false);
+            }
+            if (ride.trailers.Count > 2)
+            {
+                trailer3Button.gameObject.SetActive(true);
+                trailer3Button.transform.GetChild(0).GetComponent<TMPro.TMP_Text>().text = ride.trailers[2].count + " trailers";
+            }
+            else
+            {
+                trailer3Button.gameObject.SetActive(false);
+            }
+            if (ride.trailers.Count > 3)
+            {
+                trailer4Button.gameObject.SetActive(true);
+                trailer4Button.transform.GetChild(0).GetComponent<TMPro.TMP_Text>().text = ride.trailers[3].count + " trailers";
+            }
+            else
+            {
+                trailer4Button.gameObject.SetActive(false);
+            }
         }
     }
 
@@ -160,9 +224,13 @@ public class AttractionsBuyController : MonoBehaviour
 
     private void BuyRide(int trailers)
     {
+        gameLogic.BuyRide(selectedRide[selectedCategory], trailers);
+        Hide();
+        parentController.OpenListAttractions();
+        onBuyAttraction?.Invoke();
     }
 
-    public void Show(GameLogic game)
+    public void Show(ref GameLogic game)
     {
         if (!initialized)
         {
@@ -175,7 +243,6 @@ public class AttractionsBuyController : MonoBehaviour
         {
             availableRides.Add(ride);
         });
-        Debug.Log("Available rides: " + availableRides.Count);
         Open(availableRides);
     }
 
@@ -189,6 +256,7 @@ public class AttractionsBuyController : MonoBehaviour
     }
 
     private bool initialized = false;
+
     public void Initialize()
     {
         if (initialized)
@@ -215,5 +283,10 @@ public class AttractionsBuyController : MonoBehaviour
             Hide();
         }
         );
+
+        trailer1Button.onClick.AddListener(() => BuyRide(0));
+        trailer2Button.onClick.AddListener(() => BuyRide(1));
+        trailer3Button.onClick.AddListener(() => BuyRide(2));
+        trailer4Button.onClick.AddListener(() => BuyRide(3));
     }
 }

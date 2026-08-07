@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 
 public class WeatherDataPool
@@ -22,6 +23,26 @@ public class ClimateBand
     public TemperatureData temperatureProb { get; set; }
 
     public PrecipitationData precipitationProb { get; set; }
+
+    public bool Contains(DateTime date, int year = 2000)
+    {
+        DateTime f = ParseDate(from, year);
+        DateTime t = ParseDate(to, year);
+        DateTime d = new DateTime(year, date.Month, date.Day);
+
+        if (f <= t)
+            return d >= f && d <= t;
+        else
+            return d >= f || d <= t; // bandas que cruzan año nuevo
+    }
+
+    private DateTime ParseDate(string s, int year = 2000)
+    {
+        var parts = s.Split('-');
+        int day = int.Parse(parts[0]);
+        int month = int.Parse(parts[1]);
+        return new DateTime(year, month, day);
+    }
 }
 
 public class TemperatureData

@@ -14,6 +14,7 @@ public class MapGUIController : MonoBehaviour
     [SerializeField] Canvas container;
 
     [SerializeField] Button AttractionsButton;
+    [SerializeField] Button NextDayButton;
     private GameLogic gameLogic;
 
     private CityView hoveredCity;
@@ -27,12 +28,22 @@ public class MapGUIController : MonoBehaviour
     {
         gameLogic = GameManager.gameLogic;
         Refresh();
-        attractionsBuy = AttractionsBuyController.Create(Resources.Load<AttractionsBuyController>("UI/BuyAttractions"), this, container.transform, false);
-        attractionsList = AttractionsListController.Create(Resources.Load<AttractionsListController>("UI/AttractionsList"), this, container.transform, false, attractionsBuy);
+        attractionsBuy = AttractionsBuyController.Create(Resources.Load<AttractionsBuyController>("UI/BuyAttractions"), this, container.transform, onBuyAttraction: () =>
+        {
+            Refresh();
+        }, false);
+        attractionsList = AttractionsListController.Create(Resources.Load<AttractionsListController>("UI/AttractionsList"), this, container.transform, ref gameLogic, attractionsBuy, false);
         AttractionsButton.onClick.AddListener(() =>
         {
             HideBuyAttractions();
-            attractionsList.Toggle(gameLogic);
+            attractionsList.Toggle(ref gameLogic);
+        });
+        NextDayButton.onClick.AddListener(() =>
+        {
+            gameLogic.nextDay();
+            attractionsList.Hide();
+            attractionsBuy.Hide();
+            Refresh();
         });
     }
 
@@ -49,7 +60,7 @@ public class MapGUIController : MonoBehaviour
         }
         if (gameLogic != null)
         {
-            moneyText.text = gameLogic.money.ToString("N0") + " €";
+            moneyText.text = gameLogic.money.ToString("N2") + " €";
             dateText.text = gameLogic.date.ToString("dd MMM yyyy");
             daysText.text = $"Día {gameLogic.daysInPlace}";
             locationText.text = gameLogic.currentPlace?.name ?? "En tránsito";
@@ -80,7 +91,7 @@ public class MapGUIController : MonoBehaviour
 
     internal void OpenListAttractions()
     {
-        attractionsList.Show(gameLogic);
+        attractionsList.Show(ref gameLogic);
     }
 
     internal void HideListAttractions()
@@ -90,7 +101,7 @@ public class MapGUIController : MonoBehaviour
 
     internal void OpenBuyAttractions()
     {
-        attractionsBuy.Show(gameLogic);
+        attractionsBuy.Show(ref gameLogic);
     }
 
     internal void HideBuyAttractions()

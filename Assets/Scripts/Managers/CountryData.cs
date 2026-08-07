@@ -68,6 +68,14 @@ public class Country
         }
     }
 
+    internal double distanceBetween(Town currentPlace, Town town)
+    {
+        int i = currentPlace.index; //CREAR Y SETEAR EN EL BUILDER
+        int j = town.index;
+
+        return roads[i, j];
+    }
+
     internal void generateTownNames(CountryId countryId)
     {
         for (int i = 0; i < numTowns; i++)
@@ -184,7 +192,7 @@ public class Country
         numTowns = UnityEngine.Random.Range(minTowns, maxTowns + 1);
         for (int i = 0; i < numTowns; i++)
         {
-            towns.Add(new Town(this));
+            towns.Add(new Town(this, i));
         }
     }
 
