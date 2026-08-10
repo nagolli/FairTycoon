@@ -19,8 +19,8 @@ public static class CountryGenerator
         country.setMinTownDistances();
         country.placeTowns(width, height, 50);
         country.generateRoads(steepness);
-        country.setNeighboringTowns();
         country.generateTownNames(countryId);
+        country.setNeighboringTowns();
         country.generateTownSlots();
         country.setTownsPolicies();
         country.setDemographics();

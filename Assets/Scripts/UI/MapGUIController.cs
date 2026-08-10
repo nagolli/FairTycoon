@@ -70,10 +70,8 @@ public class MapGUIController : MonoBehaviour
     private void Update()
     {
         Vector2 mouse = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-
         Collider2D hit = Physics2D.OverlapPoint(mouse);
-
-        CityView city = hit != null ? hit.GetComponent<CityView>() : null;
+        CityView city = hit != null ? hit.GetComponentInParent<CityView>() : null;
 
         if (city == hoveredCity)
             return;
@@ -85,9 +83,12 @@ public class MapGUIController : MonoBehaviour
 
         if (hoveredCity != null)
         {
+            // Recupera el Town real desde el MapController
+            Debug.Log("Town real instance: " + hoveredCity.town.GetHashCode());
             TooltipController.Instance.Show(hoveredCity.town);
         }
     }
+
 
     internal void OpenListAttractions()
     {

@@ -66,7 +66,7 @@ public class AttractionsListController : MonoBehaviour
     }
 
 
-    private Dictionary<AttractionItem, AttractionListItemController> listControllers;
+    private Dictionary<AttractionItem, AttractionListItemController> listControllers = new Dictionary<AttractionItem, AttractionListItemController>();
     private void CleanList()
     {
         listControllers = new Dictionary<AttractionItem, AttractionListItemController>();

@@ -128,9 +128,17 @@ public class Country
             if (!placed)
             {
                 Debug.LogWarning($"Could not place town {i} after {maxAttempts} attempts.");
+
+                for (int k = i; k < numTowns; k++)
+                {
+                    towns[k].index -= 1;
+                }
+
                 //Eliminar de la lista de pueblos si no se puede colocar
                 towns.RemoveAt(i);
+                //Ajuste de indices
                 numTowns--;
+                i--;
             }
         }
     }
@@ -177,7 +185,7 @@ public class Country
                 if (i != j)
                 {
                     double distance = this.distance(towns[i], towns[j]);
-                    if (distance <= 4 * towns[i].minDistance)
+                    if (distance <= 2.5 * towns[i].minDistance && distance <= 2.5 * towns[j].minDistance)
                     {
                         towns[i].addNeighbor(towns[j]);
                         towns[j].addNeighbor(towns[i]);

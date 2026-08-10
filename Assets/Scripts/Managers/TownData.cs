@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using UnityEngine;
 
 [Serializable]
 public class Town
@@ -12,6 +13,7 @@ public class Town
     public float x;
 
     public float y;
+
     public double minDistance;
 
     static int maxPopulation = 10000000;
@@ -31,7 +33,7 @@ public class Town
 
     public List<FairSlot> fairSlots;
     internal double accumFatigue; //De 0 a 1
-    internal int reputation = 8; //De 0 a 10
+    internal int reputation = 80; //De 0 a 100
     internal int index;
 
     public Town()
@@ -47,6 +49,7 @@ public class Town
         neighbors = new Dictionary<string, Town>();
         fairSlots = new List<FairSlot>();
         index = ind;
+        Debug.Log("Town instance: " + this.GetHashCode());
     }
 
     public void addNeighbor(Town town)
@@ -65,7 +68,7 @@ public class Town
     public void calculateMinDistance()
     {
         double k = 0.2;
-        this.minDistance = k * Math.Sqrt(population);
+        minDistance = k * Math.Sqrt(population) * 10;
     }
 
     public void calculateTourismRates()
@@ -266,24 +269,24 @@ public class Town
         .Sum((AttractionItem ride) => ride.getEffectValue(RideEffects.internationalTourismBonus));
     }
 
-    void applyReputation(ReputationEffects effect)
+    public void applyReputation(ReputationEffects effect)
     {
         if (effect == ReputationEffects.accident)
-            reputation = 0;
+            reputation = 1;
         if (effect == ReputationEffects.broken)
-            reputation -= 2;
+            reputation -= 1;
         if (effect == ReputationEffects.nostalgy)
             reputation += 1;
     }
 
     public void newYear()
     {
-        applyReputation(ReputationEffects.nostalgy);
+
     }
 
     public void newMonth()
     {
-
+        applyReputation(ReputationEffects.nostalgy);
     }
 
     public void newDay(bool affectedByFair)

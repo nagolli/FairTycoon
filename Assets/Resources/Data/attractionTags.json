@@ -99,7 +99,7 @@
       "effects": {
         "fatigueDoubleChance": 0.10,
         "fatigueNoConsumeChance": 0.20,
-        "fatigueResetChance": 0.05
+        "fatigueInverseChance": 0.05
       }
     },
     {

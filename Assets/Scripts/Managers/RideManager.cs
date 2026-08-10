@@ -19,6 +19,7 @@ public enum RideStates
     Disassembling,
     Assembling,
     Broken,
+    Destroyed
 }
 
 public enum RideActions
@@ -58,6 +59,8 @@ public class AttractionItem
         };
         currentPrice = DataManager.getAttractionType(attractionData).defaultPrice;
     }
+
+    private AttractionItem() { }
 
     public void UpdateBenefit(double value)
     {
@@ -158,6 +161,13 @@ public class AttractionItem
         return result;
     }
 
+    internal double getAppeal(DemographicKeys demographic, Weather weather)
+    {
+        double globalBonus = hasEffect(RideEffects.globalAppealBonus)
+          ? getEffectValue(RideEffects.globalAppealBonus) : 0;
+        return (getAppeal(demographic) + globalBonus) * GameLogic.getWeatherPenalty(this, weather.sky, weather.temp);
+    }
+
     internal object getCategory()
     {
         CategoriesKeys result = data.category switch
@@ -195,6 +205,8 @@ public class AttractionItem
         }
         return "";
     }
+
+    public static readonly AttractionItem None = new AttractionItem();
 }
 
 public enum RideEffects
@@ -214,7 +226,7 @@ public enum RideEffects
     priceTolerance,
     fatigueDoubleChance,
     fatigueNoConsumeChance,
-    fatigueResetChance,
+    fatigueInverseChance,
     globalAppealBonus,
     crimeReduction,
     accidentPenaltyReduction

@@ -8,10 +8,10 @@
         "FR": "Enfants",
         "DE": "Kinder"
       },
-      "children": 0.60,
-      "teens": 0.10,
-      "adults": 0.10,
-      "elders": 0.10,
+      "children": 0.50,
+      "teens": 0.05,
+      "adults": 0.00,
+      "elders": 0.00,
       "defaultPrice": 1.0
     },
     {
